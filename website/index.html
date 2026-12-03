@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welding Technology and Advanced Welding Skills – Brochure | MCCIA</title>
+<meta name="description" content="Download the 5-day Welding Technology and Advanced Welding Skills curriculum brochure from MCCIA and Auto Cluster, Pune.">
+<meta name="theme-color" content="#BE7D3B">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --copper:#BE7D3B; --copper-dark:#9A5A18; --copper-deep:#7A4510;
+    --cream:#EFEAD6; --navy:#2C3179; --ink:#2A2118; --muted:#6B5F52; --line:#E2D9BF;
+    --danger:#B3261E; --ok:#1E7B46;
+    --font:"Poppins","Anek Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  html[lang="mr"]{--font:"Anek Devanagari","Poppins",system-ui,sans-serif}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; height:100%}
+  body{
+    margin:0; min-height:100%; min-height:100dvh; display:flex; flex-direction:column;
+    font-family:var(--font); color:var(--ink); line-height:1.45; -webkit-font-smoothing:antialiased;
+    background:var(--copper);
+    background-image:linear-gradient(115deg,transparent 58%,rgba(255,255,255,.08) 58%,rgba(255,255,255,.08) 82%,transparent 82%);
+  }
+  img{max-width:100%; display:block}
+  a{color:var(--navy)}
+
+  /* top bar: logos + language, one slim row */
+  .topbar{background:var(--cream); padding:8px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px}
+  .topbar img.mccia{height:34px; width:auto}
+  .topbar img.ac{height:32px; width:auto}
+  .lang{display:inline-flex; background:#fff; border:1px solid var(--line); border-radius:999px; padding:2px}
+  .lang button{appearance:none; border:0; background:transparent; color:var(--copper-deep); font:inherit; font-size:13px; font-weight:600;
+    padding:5px 12px; border-radius:999px; cursor:pointer; min-height:30px}
+  .lang button[aria-pressed="true"]{background:var(--copper-dark); color:#fff}
+  .lang button:focus-visible{outline:3px solid var(--navy); outline-offset:1px}
+
+  main{flex:1; display:flex; align-items:center; justify-content:center; padding:12px 14px calc(12px + env(safe-area-inset-bottom))}
+
+  /* the one card */
+  .card{background:#fff; border-radius:16px; width:100%; max-width:440px; padding:16px 18px 14px; box-shadow:0 12px 34px rgba(60,35,8,.28)}
+  .card-head{display:flex; gap:12px; align-items:center; margin-bottom:6px}
+  .card-head img{width:50px; height:auto; border-radius:5px; box-shadow:0 2px 8px rgba(0,0,0,.25); flex:none}
+  .card h1{font-size:17px; line-height:1.25; margin:0 0 2px; font-weight:700}
+  html[lang="mr"] .card h1{line-height:1.35}
+  .sub{margin:0; color:var(--muted); font-size:12.5px; line-height:1.4}
+
+  .field{margin:10px 0 0}
+  label{display:block; font-weight:600; font-size:13px; margin-bottom:3px}
+  .input-wrap{display:flex}
+  .prefix{display:flex; align-items:center; padding:0 11px; background:var(--cream); border:1.5px solid var(--line); border-right:0;
+    border-radius:11px 0 0 11px; font-weight:600; color:var(--muted); font-size:15px}
+  input[type=text],input[type=tel],input[type=email]{
+    width:100%; font:inherit; font-size:16px; /* 16px stops iOS zoom-on-focus */
+    padding:9px 13px; min-height:44px; border:1.5px solid var(--line); border-radius:11px; background:#fff; color:var(--ink)}
+  .prefix + input{border-radius:0 11px 11px 0}
+  input::placeholder{color:#A39784}
+  input:focus{outline:none; border-color:var(--copper-dark); box-shadow:0 0 0 3px rgba(190,125,59,.25)}
+  input[aria-invalid="true"]{border-color:var(--danger)}
+  .err{color:var(--danger); font-size:12.5px; margin:3px 0 0; line-height:1.3}
+  .err:empty{display:none}
+  .hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden}
+
+  .btn{appearance:none; border:0; cursor:pointer; width:100%; margin-top:14px; min-height:50px; background:var(--copper-dark); color:#fff;
+    font:inherit; font-weight:700; font-size:16px; border-radius:11px; display:flex; align-items:center; justify-content:center; gap:9px;
+    text-decoration:none; padding:10px 14px; transition:background .15s}
+  .btn:hover{background:var(--copper-deep)}
+  .btn:focus-visible{outline:3px solid var(--navy); outline-offset:2px}
+  .btn[disabled]{opacity:.7; cursor:wait}
+  .btn.secondary{background:#fff; color:var(--copper-deep); border:1.5px solid var(--copper-dark); font-size:14px; min-height:42px; font-weight:600; margin-top:8px}
+  .btn.secondary:hover{background:var(--cream)}
+  .btn svg{width:19px; height:19px; flex:none}
+  .consent{font-size:11.5px; color:var(--muted); margin:9px 0 0; line-height:1.4}
+  .form-error{background:#FDECEA; color:var(--danger); border-radius:9px; padding:8px 11px; font-size:13px; margin-top:10px}
+
+  /* success state (same card, same screen) */
+  .success[hidden], form[hidden], .form-error[hidden]{display:none}
+  .success-top{display:flex; gap:12px; align-items:center; margin-bottom:12px}
+  .tick{width:44px; height:44px; border-radius:50%; background:#E4F4EA; color:var(--ok); display:flex; align-items:center; justify-content:center; flex:none}
+  .tick svg{width:24px; height:24px}
+  .success h2{font-size:20px; margin:0; line-height:1.2}
+  .contacts{margin-top:12px; padding-top:10px; border-top:1px dashed var(--line)}
+  .contacts p{margin:0 0 4px; font-size:12.5px; color:var(--muted)}
+  .person{display:flex; justify-content:space-between; align-items:center; gap:8px; padding:5px 0; flex-wrap:wrap}
+  .person b{display:block; font-size:13.5px; line-height:1.25}
+  .person span{font-size:11.5px; color:var(--muted)}
+  .person .links{display:flex; gap:6px}
+  .chip{display:inline-flex; align-items:center; padding:6px 11px; border-radius:999px; font-size:13px; font-weight:600;
+    background:var(--cream); color:var(--copper-deep); text-decoration:none; min-height:34px}
+  .chip:focus-visible{outline:3px solid var(--navy)}
+
+  .demo{background:#FFF3CD; color:#664D03; border-bottom:1px solid #ECD58A; padding:6px 14px; font-size:12px; text-align:center}
+  .demo[hidden]{display:none}
+  @media (max-height:640px){ .card{padding:12px 16px 12px} .field{margin-top:7px} .btn{margin-top:10px} .consent{margin-top:6px} }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="demo" id="demoBanner" hidden>
+  Demo mode: no Google Sheet is connected yet, so submissions are NOT being saved. Set <code>SCRIPT_URL</code> in index.html.
+</div>
+
+<header class="topbar">
+  <img class="mccia" src="assets/mccia-logo.png" alt="MCCIA – Mahratta Chamber of Commerce, Industries & Agriculture" width="71" height="34">
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="mr" aria-pressed="false" lang="mr">मराठी</button>
+  </div>
+  <img class="ac" src="assets/autocluster-logo.png" alt="Auto Cluster Development and Research Institute" width="61" height="32">
+</header>
+
+<main>
+  <section class="card" id="card" aria-live="polite">
+
+    <form id="leadForm" novalidate autocomplete="on">
+      <div class="card-head">
+        <img id="coverImg" src="assets/cover-en-1.jpg" alt="" width="50" height="64">
+        <div>
+          <h1 data-i18n="title">Welding Technology and Advanced Welding Skills</h1>
+          <p class="sub" data-i18n="formSub">5-day programme. Share 3 quick details to download the brochure (PDF).</p>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="company" data-i18n="lblCompany">Company name</label>
+        <input id="company" name="company" type="text" autocomplete="organization" maxlength="120" required
+               data-i18n-ph="phCompany" placeholder="e.g. Sharma Engineering Pvt. Ltd." aria-describedby="e-company">
+        <p class="err" id="e-company" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label for="mobile" data-i18n="lblMobile">Mobile number</label>
+        <div class="input-wrap">
+          <span class="prefix" aria-hidden="true">+91</span>
+          <input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="16" required
+                 placeholder="98XXXXXXXX" aria-describedby="e-mobile">
+        </div>
+        <p class="err" id="e-mobile" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label for="email" data-i18n="lblEmail">Email ID</label>
+        <input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false"
+               maxlength="150" required placeholder="name@company.com" aria-describedby="e-email">
+        <p class="err" id="e-email" role="alert"></p>
+      </div>
+
+      <!-- honeypot: real visitors never see or fill this -->
+      <div class="hp" aria-hidden="true">
+        <label for="website">Website</label>
+        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="form-error" id="formError" role="alert" hidden></div>
+
+      <button class="btn" id="submitBtn" type="submit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        <span data-i18n="btnSubmit">Download brochure</span>
+      </button>
+      <p class="consent" data-i18n="consent">By submitting, you agree that MCCIA may contact you about the Welding Skilling Programme.</p>
+    </form>
+
+    <div class="success" id="success" hidden>
+      <div class="success-top">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <div>
+          <h2 data-i18n="thanks">Thank you!</h2>
+          <p class="sub" data-i18n="ready">Your brochure is ready to download.</p>
+        </div>
+      </div>
+
+      <a class="btn" id="dlMain" href="brochure/Welding-Skills-Brochure-English.pdf" download style="margin-top:0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        <span id="dlMainText">Download brochure (PDF)</span>
+      </a>
+      <a class="btn secondary" id="dlAlt" href="brochure/Welding-Skills-Brochure-Marathi.pdf" download>
+        <span id="dlAltText">Also available in मराठी</span>
+      </a>
+
+      <div class="contacts">
+        <p data-i18n="questions">Questions about batches or enrolment? Call or write to us:</p>
+        <div class="person">
+          <div><b data-i18n="p1name">Mr. Pratik Jagtap</b><span data-i18n="p1role">Manager, MCCIA</span></div>
+          <div class="links">
+            <a class="chip" href="tel:+919527513545">95275 13545</a>
+            <a class="chip" href="mailto:pratikj@mcciapune.com">Email</a>
+          </div>
+        </div>
+        <div class="person">
+          <div><b data-i18n="p2name">Mr. Aniruddha Brahma</b><span data-i18n="p2role">Associate Director, MCCIA</span></div>
+          <div class="links">
+            <a class="chip" href="tel:+919960202226">99602 02226</a>
+            <a class="chip" href="mailto:aniruddhab@mcciapune.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+/* =====================================================================
+   CONFIGURATION: the only thing you must change is SCRIPT_URL
+   ===================================================================== */
+const CONFIG = {
+  // Paste the Web App URL from Google Apps Script (Deploy > Manage deployments). Ends in /exec
+  SCRIPT_URL: "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE",
+  DEFAULT_SOURCE: "qr-stall",              // overridden by ?src=... in the QR link
+  BROCHURES: {
+    en: { file: "brochure/Welding-Skills-Brochure-English.pdf", size: "3 MB" },
+    mr: { file: "brochure/Welding-Skills-Brochure-Marathi.pdf", size: "3 MB" }
+  },
+  COVERS: { en: "assets/cover-en-1.jpg", mr: "assets/cover-mr-1.jpg" }
+};
+
+/* ---------------------------- translations ---------------------------- */
+const I18N = {
+  en: {
+    eyebrow: "5-Day Programme · Auto Cluster, Chinchwad, Pune",
+    title: "Welding Technology and Advanced Welding Skills",
+    lead: "Move beyond basic welding: process selection, advanced techniques, defect prevention and consistent weld quality. Half-day theory and half-day hands-on practice, every day.",
+    formTitle: "Download the brochure",
+    formSub: "5-day programme. Share 3 quick details to download the brochure (PDF).",
+    lblCompany: "Company name", lblMobile: "Mobile number", lblEmail: "Email ID",
+    phCompany: "e.g. Sharma Engineering Pvt. Ltd.",
+    btnSubmit: "Download brochure", btnSending: "Submitting…",
+    consent: "By submitting, you agree that MCCIA may contact you about the Welding Skilling Programme.",
+    errCompany: "Please enter your company name.",
+    errMobile: "Please enter a valid 10-digit mobile number.",
+    errEmail: "Please enter a valid email address.",
+    errSpam: "Something went wrong. Please try again.",
+    thanks: "Thank you!", ready: "Your brochure is ready to download.",
+    dlMain: (s)=>`Download brochure (PDF)`,
+    dlAlt: "Also available in मराठी",
+    questions: "Questions about batches or enrolment? Call or write to us:",
+    p1name: "Mr. Pratik Jagtap", p1role: "Manager, MCCIA",
+    p2name: "Mr. Aniruddha Brahma", p2role: "Associate Director, MCCIA",
+    glance: "Programme at a glance",
+    f1a: "5 days", f1b: "40 training hours",
+    f2a: "15", f2b: "participants per batch",
+    f3a: "Hands-on", f3b: "4 hours of practice daily",
+    f4a: "Certificate", f4b: "MCCIA & Auto Cluster",
+    whoTitle: "Who can attend",
+    whoText: "Welders, welding supervisors, production engineers, quality inspectors and production managers in fabrication, automotive components, engineering and manufacturing units.",
+    footer: "Mahratta Chamber of Commerce, Industries & Agriculture (MCCIA) · Auto Cluster Development and Research Institute",
+    pageTitle: "Welding Technology and Advanced Welding Skills – Brochure | MCCIA"
+  },
+  mr: {
+    eyebrow: "५ दिवसीय कार्यशाळा · ऑटो क्लस्टर, चिंचवड, पुणे",
+    title: "वेल्डिंग टेक्नॉलॉजी आणि ॲडव्हान्स वेल्डिंग स्किल्स",
+    lead: "वेल्डिंगसाठी योग्य प्रक्रियेची निवड, प्रगत तंत्रज्ञान, दोष प्रतिबंध आणि सातत्यपूर्ण दर्जा. दररोज अर्धा दिवस थिअरी आणि अर्धा दिवस प्रत्यक्ष सराव.",
+    formTitle: "ब्रोशर डाउनलोड करा",
+    formSub: "५ दिवसीय कार्यशाळा. ब्रोशर (PDF) डाउनलोड करण्यासाठी तीन माहिती भरा.",
+    lblCompany: "कंपनीचे नाव", lblMobile: "मोबाईल क्रमांक", lblEmail: "ईमेल आयडी",
+    phCompany: "उदा. शर्मा इंजिनिअरिंग प्रा. लि.",
+    btnSubmit: "ब्रोशर डाउनलोड करा", btnSending: "सबमिट होत आहे…",
+    consent: "सबमिट केल्यावर, वेल्डिंग स्किलिंग प्रोग्रामबद्दल MCCIA तुमच्याशी संपर्क साधू शकते, यास तुमची संमती आहे.",
+    errCompany: "कृपया कंपनीचे नाव लिहा.",
+    errMobile: "कृपया १० अंकी वैध मोबाईल क्रमांक लिहा.",
+    errEmail: "कृपया वैध ईमेल आयडी लिहा.",
+    errSpam: "काहीतरी चुकले. कृपया पुन्हा प्रयत्न करा.",
+    thanks: "धन्यवाद!", ready: "तुमचे ब्रोशर डाउनलोड करण्यासाठी तयार आहे.",
+    dlMain: (s)=>`ब्रोशर डाउनलोड करा (PDF)`,
+    dlAlt: "English brochure also available",
+    questions: "बॅच किंवा नोंदणीबद्दल प्रश्न आहेत? आम्हाला संपर्क करा:",
+    p1name: "श्री. प्रतीक जगताप", p1role: "व्यवस्थापक, MCCIA",
+    p2name: "श्री. अनिरुद्ध ब्रह्मा", p2role: "असोसिएट डायरेक्टर, MCCIA",
+    glance: "एका नजरेत कार्यशाळा",
+    f1a: "५ दिवस", f1b: "४० तास प्रशिक्षण",
+    f2a: "१५", f2b: "सहभागी प्रति बॅच",
+    f3a: "प्रत्यक्ष सराव", f3b: "दररोज ४ तास",
+    f4a: "प्रमाणपत्र", f4b: "MCCIA आणि ऑटो क्लस्टर",
+    whoTitle: "कोण सहभागी होऊ शकते?",
+    whoText: "फॅब्रिकेशन, ऑटोमोटिव्ह, इंजिनिअरिंग आणि उत्पादन क्षेत्रातील वेल्डर, वेल्डिंग सुपरवायझर, उत्पादन अभियंता, गुणवत्ता निरीक्षक आणि उत्पादन व्यवस्थापक.",
+    footer: "मराठा चेंबर ऑफ कॉमर्स, इंडस्ट्रीज अँड ॲग्रिकल्चर (MCCIA) · ऑटो क्लस्टर डेव्हलपमेंट अँड रिसर्च इन्स्टिट्यूट",
+    pageTitle: "वेल्डिंग टेक्नॉलॉजी आणि ॲडव्हान्स वेल्डिंग स्किल्स – ब्रोशर | MCCIA"
+  }
+};
+
+/* ------------------------------- helpers ------------------------------- */
+const $ = (id) => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+const SOURCE = (params.get("src") || CONFIG.DEFAULT_SOURCE).slice(0, 40);
+const CONFIGURED = /^https:\/\/script\.google(usercontent)?\.com\//.test(CONFIG.SCRIPT_URL);
+const store = {
+  get(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+let lang = (params.get("lang") === "mr" || (!params.get("lang") && /^mr/i.test(navigator.language || ""))) ? "mr" : "en";
+
+function t(key){ return I18N[lang][key]; }
+
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.title = t("pageTitle");
+  document.querySelectorAll("[data-i18n]").forEach(el => { const v = I18N[lang][el.dataset.i18n]; if (typeof v === "string") el.textContent = v; });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el => { el.placeholder = I18N[lang][el.dataset.i18nPh]; });
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  $("coverImg").src = CONFIG.COVERS[lang];
+  // download buttons: main = current language, alt = other language
+  const other = lang === "en" ? "mr" : "en";
+  $("dlMain").href = CONFIG.BROCHURES[lang].file;
+  $("dlMainText").textContent = t("dlMain")(CONFIG.BROCHURES[lang].size);
+  $("dlAlt").href = CONFIG.BROCHURES[other].file;
+  $("dlAltText").textContent = t("dlAlt");
+  // re-render any visible validation messages in the new language
+  ["company","mobile","email"].forEach(f => { if ($("e-"+f).dataset.k) $("e-"+f).textContent = t($("e-"+f).dataset.k); });
+  if (!$("submitBtn").disabled) $("submitBtn").querySelector("span").textContent = t("btnSubmit");
+}
+
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
+  lang = b.dataset.lang; applyLang();
+  const u = new URL(location.href); u.searchParams.set("lang", lang); history.replaceState(null, "", u);
+}));
+
+/* ------------------------------ validation ------------------------------ */
+function normaliseMobile(raw){
+  let d = String(raw).replace(/[\s\-().]/g, "");
+  d = d.replace(/^\+?91(?=\d{10}$)/, "").replace(/^0(?=\d{10}$)/, "");
+  return d;
+}
+const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function setErr(field, key){
+  const p = $("e-"+field), input = $(field);
+  p.dataset.k = key || ""; p.textContent = key ? t(key) : "";
+  input.setAttribute("aria-invalid", key ? "true" : "false");
+}
+function validate(){
+  const company = $("company").value.trim();
+  const mobile = normaliseMobile($("mobile").value);
+  const email = $("email").value.trim();
+  let first = null;
+  const bad = (f,k) => { setErr(f,k); if(!first) first = $(f); };
+  company.length >= 2 ? setErr("company") : bad("company","errCompany");
+  /^[6-9]\d{9}$/.test(mobile) ? setErr("mobile") : bad("mobile","errMobile");
+  emailRe.test(email) ? setErr("email") : bad("email","errEmail");
+  if (first){ first.focus(); return null; }
+  return { company, mobile, email };
+}
+["company","mobile","email"].forEach(f => $(f).addEventListener("input", () => { if ($(f).getAttribute("aria-invalid")==="true") setErr(f); }));
+
+/* ------------------------- sending + offline queue ------------------------- */
+function uuid(){
+  if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return "id-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+}
+// returns "ok" | "retry" | "rejected"
+async function send(payload){
+  if (!CONFIGURED){ console.warn("[demo mode] SCRIPT_URL not set; payload not sent:", payload); return "ok"; }
+  const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 15000);
+  try{
+    // text/plain keeps this a "simple" request, so no CORS pre-flight (Apps Script can't answer one)
+    const res = await fetch(CONFIG.SCRIPT_URL, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" },
+                                                 body: JSON.stringify(payload), signal: ctrl.signal, redirect:"follow" });
+    const j = await res.json();
+    if (j && j.ok) return "ok";
+    return (j && j.permanent) ? "rejected" : "retry";
+  }catch(e){ return "retry"; }
+  finally{ clearTimeout(timer); }
+}
+async function flushQueue(){
+  const q = store.get("mccia_pending") || [];
+  if (!q.length) return;
+  const left = [];
+  for (const item of q){ const r = await send(item); if (r === "retry") left.push(item); }
+  store.set("mccia_pending", left);
+}
+window.addEventListener("online", flushQueue);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) flushQueue(); });
+
+/* -------------------------------- submit -------------------------------- */
+function showSuccess(){
+  $("leadForm").hidden = true; $("success").hidden = false;
+  $("dlMain").focus({ preventScroll:true });
+}
+$("leadForm").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  $("formError").hidden = true;
+  if ($("website").value) { $("formError").textContent = t("errSpam"); $("formError").hidden = false; return; } // bot
+  const v = validate(); if (!v) return;
+
+  const btn = $("submitBtn"); btn.disabled = true; btn.querySelector("span").textContent = t("btnSending");
+  const payload = { id: uuid(), company: v.company, mobile: v.mobile, email: v.email,
+                    lang, source: SOURCE, page: location.origin + location.pathname,
+                    submittedAt: new Date().toISOString(), ua: navigator.userAgent.slice(0, 160) };
+  const result = await send(payload);
+  if (result === "retry"){          // weak network at the stall: keep the lead, retry in background
+    const q = store.get("mccia_pending") || []; q.push(payload); store.set("mccia_pending", q);
+  }
+  store.set("mccia_unlocked", true);
+  btn.disabled = false; btn.querySelector("span").textContent = t("btnSubmit");
+  showSuccess();
+});
+
+/* --------------------------------- init --------------------------------- */
+applyLang();
+if (!CONFIGURED) $("demoBanner").hidden = false;
+if (store.get("mccia_unlocked")) { $("leadForm").hidden = true; $("success").hidden = false; }
+flushQueue();
+</script>
+</body>
+</html>
